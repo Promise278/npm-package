@@ -1,17 +1,3 @@
-const add = (a, b) => {
-    return a + b;
-}
+const calculate = require("./")
 
-const sub = (a, b) => {
-    return a - b;
-}
-
-const divide = (a, b) => {
-    return a / b;
-}
-
-const mul = (a, b) => {
-    return a * b;
-}
-
-module.exports = { add, sub, divide, mul }
+console.log(calculate.add(2, 5))
