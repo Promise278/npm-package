@@ -1,0 +1,11 @@
+{
+  "name": "promise-practice",
+  "version": "2.4.0",
+  "description": "these is my first npm package that i created",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "author": "Promise",
+  "license": "ISC"
+}
