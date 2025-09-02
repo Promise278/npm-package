@@ -13,6 +13,7 @@
     "url": "https://github.com/Promise278/npm-package"
   },
   "dependencies": {
+    "@diamonaz/myjmath-package": "^1.0.0",
     "promise-practice": "^2.4.1",
     "ptb-test": "^1.0.0"
   }
